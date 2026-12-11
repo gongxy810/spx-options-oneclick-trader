@@ -47,7 +47,7 @@ Local data is stored in `%LOCALAPPDATA%\SPXQuickTrader\live`.
 
 1. Use Windows 10 or 11 (x64).
 2. Install **IB Gateway** and log in to your **live** account. The API port is `4001` by default. Turn off *Read-Only API*.
-3. Download and unzip `瞬衡 SPX Trader-1.0.0.zip` from [Releases](https://github.com/gongxy810/spx-options-oneclick-trader/releases). Keep the `.exe` and the `_internal/` folder together.
+3. Download and unzip `SPX.Trader-1.0.0.zip` from [Releases](https://github.com/gongxy810/spx-options-oneclick-trader/releases). Keep the `.exe` and the `_internal/` folder together.
 4. Run `瞬衡 SPX Trader.exe`. You can also use `launch.cmd`, which starts it with `--live`.
 5. **Explicitly select the live account** in the dialog that appears. Then choose the symbol, quantity, direction and expiry.
 

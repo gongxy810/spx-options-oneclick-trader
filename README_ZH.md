@@ -47,7 +47,7 @@
 
 1. 使用 Windows 10/11（x64）。
 2. 安装 **IB Gateway** 并登录**实盘**账户，API 端口默认 `4001`，并关闭 Read-Only API。
-3. 从 [Releases](https://github.com/gongxy810/spx-options-oneclick-trader/releases) 下载并解压 `瞬衡 SPX Trader-1.0.0.zip`，`.exe` 要与 `_internal/` 文件夹放在一起。
+3. 从 [Releases](https://github.com/gongxy810/spx-options-oneclick-trader/releases) 下载并解压 `SPX.Trader-1.0.0.zip`，`.exe` 要与 `_internal/` 文件夹放在一起。
 4. 双击 `瞬衡 SPX Trader.exe` 启动，也可以运行 `launch.cmd`（它以 `--live` 参数启动程序）。
 5. 在弹出的窗口中**明确选择实盘账户**，然后选择品种、张数、方向和到期日。
 
